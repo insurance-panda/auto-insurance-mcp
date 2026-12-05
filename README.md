@@ -53,6 +53,17 @@ npm start
 }
 ```
 
+### Run with Docker
+
+The repository includes a `Dockerfile`. The image has no dependencies beyond Node.js and makes no network calls.
+
+```bash
+docker build -t insurance-panda-mcp .
+docker run -i --rm insurance-panda-mcp
+```
+
+To use the container from an MCP client, set the command to `docker` with the arguments `run`, `-i`, `--rm`, `insurance-panda-mcp`.
+
 ## About Insurance Panda
 
 [Insurance Panda](https://www.insurancepanda.com/) is a free car insurance comparison and driver education platform available on **Web, iOS, and Android**:
@@ -67,3 +78,7 @@ Each state's liability minimum was checked on December 2, 2026 against an offici
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+## Security
+
+The server is read-only and stores nothing. To report a problem, see [SECURITY.md](./SECURITY.md).
