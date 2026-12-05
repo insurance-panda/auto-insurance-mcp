@@ -1,61 +1,61 @@
 # US State Minimum Auto Insurance Requirements (2026)
 
-Published by [Insurance Panda](https://www.insurancepanda.com/) | Reference data verified November 26, 2026 via [Insure.com](https://www.insure.com/car-insurance/minimum-coverage-levels.html).
+Published by [Insurance Panda](https://www.insurancepanda.com/) | Compiled November 26, 2026 with [Insure.com](https://www.insure.com/car-insurance/minimum-coverage-levels.html) as the starting reference. Each state's liability minimum was checked against the official state source linked in its row on December 2, 2026.
 
 > **Disclaimer:** For consumer education only. Always confirm current legal minimums with your state DMV or Department of Insurance. Insurance Panda is an independent comparison and education service, not an insurance company or underwriter.
 
-| State | Abbr | Mandatory | Minimum Liability (BI/BI/PD) | Additional Requirements | Notes |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Alabama | AL | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| Alaska | AK | Yes | 50/100/25 ($50,000 / $100,000 / $25,000) | Not required |  |
-| Arizona | AZ | Yes | 25/50/15 ($25,000 / $50,000 / $15,000) | Not required |  |
-| Arkansas | AR | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| California | CA | Yes | 30/60/15 ($30,000 / $60,000 / $15,000) | Not required | Updated Jan 1, 2025 from 15/30/5 to 30/60/15. |
-| Colorado | CO | Yes | 25/50/15 ($25,000 / $50,000 / $15,000) | Not required |  |
-| Connecticut | CT | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000 |  |
-| Delaware | DE | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | PIP: $15,000 per person / $30,000 per accident |  |
-| District of Columbia | DC | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM BI: $25,000/$50,000; UMPD: $5,000 |  |
-| Florida | FL | Yes | 0/0/10 ($0 / $0 / $10,000) | PIP: $10,000 | Bodily injury liability isn't required to register most private passenger vehicles. After certain crashes or violations, drivers must show 10/20/10 under the Financial Responsibility Law, or 100/300/50 (FR-44) after a DUI. |
-| Georgia | GA | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| Hawaii | HI | Yes | 40/80/20 ($40,000 / $80,000 / $20,000) | PIP: $10,000 | Limits increased from 20/40/10 to 40/80/20 for policies effective on or after January 1, 2026. |
-| Idaho | ID | Yes | 25/50/15 ($25,000 / $50,000 / $15,000) | Not required |  |
-| Illinois | IL | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | UM BI: $25,000/$50,000; UMPD: $5,000 |  |
-| Indiana | IN | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| Iowa | IA | Yes | 20/40/15 ($20,000 / $40,000 / $15,000) | Not required |  |
-| Kansas | KS | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM BI: $25,000/$50,000; PIP: $4,500 |  |
-| Kentucky | KY | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required (PIP optional opt-out) |  |
-| Louisiana | LA | Yes | 15/30/25 ($15,000 / $30,000 / $25,000) | Not required |  |
-| Maine | ME | Yes | 50/100/25 ($50,000 / $100,000 / $25,000) | MedPay: $2,000; UM BI: $50,000/$100,000 |  |
-| Maryland | MD | Yes | 30/60/15 ($30,000 / $60,000 / $15,000) | UM BI: $30,000/$60,000; UMPD: $15,000 |  |
-| Massachusetts | MA | Yes | 25/50/30 ($25,000 / $50,000 / $30,000) | UM BI: $25,000/$50,000; PIP: $8,000 | Limits increased July 1, 2025 to 25/50/30; uninsured auto bodily injury rose from 20/40 to 25/50. |
-| Michigan | MI | Yes | 50/100/10 ($50,000 / $100,000 / $10,000) | Property Protection: $1,000,000; PIP: $250,000 (standard tier) |  |
-| Minnesota | MN | Yes | 30/60/10 ($30,000 / $60,000 / $10,000) | UM/UIM BI: $25,000/$50,000; PIP: $40,000 |  |
-| Mississippi | MS | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| Missouri | MO | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000 |  |
-| Montana | MT | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | Not required |  |
-| Nebraska | NE | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000 |  |
-| Nevada | NV | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | Not required |  |
-| New Hampshire | NH | No* | 25/50/25 ($25,000 / $50,000 / $25,000) | If insured: MedPay $1,000; UM/UIM BI $25,000/$50,000 | Only US state not requiring auto insurance if financial responsibility is met; limits apply if purchasing a policy. |
-| New Jersey | NJ | Yes | 35/70/25 ($35,000 / $70,000 / $25,000) | UM BI: $25,000/$50,000; UMPD: $25,000; UIMPD: $25,000; PIP: $15,000 | Standard policy minimums increased in 2026. |
-| New Mexico | NM | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | Not required |  |
-| New York | NY | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM/UIM BI: $25,000/$50,000; PIP: $50,000 |  |
-| North Carolina | NC | Yes | 50/100/50 ($50,000 / $100,000 / $50,000) | UM BI: $50,000/$100,000; UMPD: $50,000 | Updated July 1, 2025 from 30/60/25 to 50/100/50. |
-| North Dakota | ND | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000; PIP: $30,000 |  |
-| Ohio | OH | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| Oklahoma | OK | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| Oregon | OR | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | UM BI: $25,000/$50,000; PIP: $15,000 |  |
-| Pennsylvania | PA | Yes | 15/30/5 ($15,000 / $30,000 / $5,000) | PIP (Medical Benefits): $5,000 |  |
-| Rhode Island | RI | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| South Carolina | SC | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM BI: $25,000/$50,000; UMPD: $25,000 |  |
-| South Dakota | SD | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000 |  |
-| Tennessee | TN | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  |
-| Texas | TX | Yes | 30/60/25 ($30,000 / $60,000 / $25,000) | Not required |  |
-| Utah | UT | Yes | 30/65/25 ($30,000 / $65,000 / $25,000) | PIP: $3,000 | Updated Jan 1, 2025 from 25/65/15 to 30/65/25. |
-| Vermont | VT | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM/UIM BI: $50,000/$100,000; UMPD: $10,000 |  |
-| Virginia | VA | Yes | 50/100/25 ($50,000 / $100,000 / $25,000) | UM BI: $50,000/$100,000; UMPD: $25,000 | Uninsured motorist fee option eliminated July 2024; limits rose to 50/100/25 Jan 1, 2025. |
-| Washington | WA | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | Not required |  |
-| West Virginia | WV | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM BI: $25,000/$50,000; UMPD: $25,000 |  |
-| Wisconsin | WI | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM BI: $25,000/$50,000 |  |
-| Wyoming | WY | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | Not required |  |
+| State | Abbr | Mandatory | Minimum Liability (BI/BI/PD) | Additional Requirements | Notes | Official Source |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Alabama | AL | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Alabama Department of Revenue](https://www.revenue.alabama.gov/tax-types/mandatory-liability-insurance/) |
+| Alaska | AK | Yes | 50/100/25 ($50,000 / $100,000 / $25,000) | Not required |  | [Alaska Division of Motor Vehicles](https://dmv.alaska.gov/vehicle-services/mandatory-insurance) |
+| Arizona | AZ | Yes | 25/50/15 ($25,000 / $50,000 / $15,000) | Not required |  | [Arizona Department of Transportation](https://azdot.gov/mvd/services/vehicle-services/vehicle-insurance-information) |
+| Arkansas | AR | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Arkansas Insurance Department](https://insurance.arkansas.gov/documents/automobile-insurance-brochure/) |
+| California | CA | Yes | 30/60/15 ($30,000 / $60,000 / $15,000) | Not required | Updated Jan 1, 2025 from 15/30/5 to 30/60/15. | [California Department of Motor Vehicles](https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/) |
+| Colorado | CO | Yes | 25/50/15 ($25,000 / $50,000 / $15,000) | Not required |  | [Colorado Division of Insurance](https://doi.colorado.gov/insurance-products/auto-insurance) |
+| Connecticut | CT | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000 |  | [Connecticut Insurance Department](https://portal.ct.gov/cid/knowledge-base/articles/what-is-auto-insurance) |
+| Delaware | DE | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | PIP: $15,000 per person / $30,000 per accident |  | [Delaware Division of Motor Vehicles](https://dmv.de.gov/VehicleServices/registration/index.shtml?dc=ve_reg_insurance) |
+| District of Columbia | DC | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM BI: $25,000/$50,000; UMPD: $5,000 |  | [DC Department of Motor Vehicles](https://dmv.dc.gov/service/vehicle-insurance) |
+| Florida | FL | Yes | 0/0/10 ($0 / $0 / $10,000) | PIP: $10,000 | Bodily injury liability isn't required to register most private passenger vehicles. After certain crashes or violations, drivers must show 10/20/10 under the Financial Responsibility Law, or 100/300/50 (FR-44) after a DUI. | [Florida Highway Safety and Motor Vehicles](https://www.flhsmv.gov/insurance/) |
+| Georgia | GA | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Georgia Office of Commissioner of Insurance](https://oci.georgia.gov/insurance-resources/auto) |
+| Hawaii | HI | Yes | 40/80/20 ($40,000 / $80,000 / $20,000) | PIP: $10,000 | Limits increased from 20/40/10 to 40/80/20 for policies effective on or after January 1, 2026. | [Hawaii Insurance Division](https://cca.hawaii.gov/ins/files/2023/05/Auto-Minimum-Limits-FAQs.pdf) |
+| Idaho | ID | Yes | 25/50/15 ($25,000 / $50,000 / $15,000) | Not required |  | [Idaho Department of Insurance](https://doi.idaho.gov/consumers/auto-insurance/required-auto-coverage/) |
+| Illinois | IL | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | UM BI: $25,000/$50,000 |  | [Illinois Department of Insurance](https://idoi.illinois.gov/consumers/consumerinsurance/auto-insurance-shopping-guide.html) |
+| Indiana | IN | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Indiana Bureau of Motor Vehicles](https://www.in.gov/bmv/licenses-permits-ids/suspension-and-reinstatement/proof-of-financial-responsibility) |
+| Iowa | IA | Yes | 20/40/15 ($20,000 / $40,000 / $15,000) | Not required |  | [Iowa Insurance Division](https://iid.iowa.gov/consumers/insurance/auto) |
+| Kansas | KS | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000; PIP: $4,500 |  | [Kansas Department of Insurance](https://insurance.ks.gov/documents/department/publications/auto-shoppers-guide.pdf) |
+| Kentucky | KY | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | PIP: $10,000 (may be rejected in writing) |  | [Kentucky Transportation Cabinet](https://drive.ky.gov/Vehicles/Pages/Mandatory-Insurance.aspx) |
+| Louisiana | LA | Yes | 15/30/25 ($15,000 / $30,000 / $25,000) | Not required |  | [Louisiana Department of Insurance](https://www.ldi.la.gov/docs/default-source/documents/publicaffairs/consumerpublications/consumer's-guide-to-auto-insurance.pdf) |
+| Maine | ME | Yes | 50/100/25 ($50,000 / $100,000 / $25,000) | MedPay: $2,000; UM/UIM BI: $50,000/$100,000 |  | [Maine Bureau of Insurance](https://www.maine.gov/pfr/insurance/consumers/auto-insurance/insurance-required-by-law) |
+| Maryland | MD | Yes | 30/60/15 ($30,000 / $60,000 / $15,000) | UM/UIM BI: $30,000/$60,000; UMPD: $15,000; PIP: $2,500 (may be waived) |  | [Maryland Motor Vehicle Administration](https://mva.maryland.gov/title-registration/auto-insurance-requirements) |
+| Massachusetts | MA | Yes | 25/50/30 ($25,000 / $50,000 / $30,000) | UM BI: $25,000/$50,000; PIP: $8,000 | Limits increased July 1, 2025 to 25/50/30; uninsured auto bodily injury rose from 20/40 to 25/50. | [Massachusetts Division of Insurance](https://www.mass.gov/info-details/basics-of-auto-insurance) |
+| Michigan | MI | Yes | 50/100/10 ($50,000 / $100,000 / $10,000) | Property Protection: $1,000,000; PIP: required, insured chooses the medical limit (unlimited, $500,000 or $250,000; lower options need qualifying health coverage) |  | [Michigan Department of Insurance and Financial Services](https://www.michigan.gov/autoinsurance/frequently-asked-questions) |
+| Minnesota | MN | Yes | 30/60/10 ($30,000 / $60,000 / $10,000) | UM/UIM BI: $25,000/$50,000; PIP: $40,000 |  | [Minnesota Department of Commerce](https://mn.gov/commerce-stat/pdfs/auto-insurance-guide.pdf) |
+| Mississippi | MS | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Mississippi Insurance Department](https://www.mid.ms.gov/mississippi-insurance-department/consumers/auto-insurance/) |
+| Missouri | MO | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM BI: $25,000/$50,000 |  | [Missouri Department of Revenue](https://dor.mo.gov/driver-license/insurance/) |
+| Montana | MT | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | Not required |  | [Montana Code Annotated 61-6-103](https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0010/section_0030/0610-0060-0010-0030.html) |
+| Nebraska | NE | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000 |  | [Nebraska Department of Insurance](https://doi.nebraska.gov/important-auto-insurance-and-types-coverage) |
+| Nevada | NV | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | Not required |  | [Nevada Division of Insurance](https://doi.nv.gov/Consumers/Automobile-Insurance/) |
+| New Hampshire | NH | No* | 25/50/25 ($25,000 / $50,000 / $25,000) | If insured: MedPay $1,000; UM/UIM BI $25,000/$50,000 | Only US state not requiring auto insurance if financial responsibility is met; limits apply if purchasing a policy. | [New Hampshire Insurance Department](https://mm.nh.gov/files/uploads/nhid/documents/nh-auto-guide.pdf) |
+| New Jersey | NJ | Yes | 35/70/25 ($35,000 / $70,000 / $25,000) | UM/UIM BI: $35,000/$70,000; UMPD: $25,000; UIMPD: $25,000; PIP: $15,000 | Standard policy minimums increased in 2026. | [New Jersey Department of Banking and Insurance](https://www.nj.gov/dobi/division_consumers/pdf/autoguide2026.pdf) |
+| New Mexico | NM | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | Not required |  | [New Mexico Motor Vehicle Division](https://www.mvd.newmexico.gov/vehicles/insurance/) |
+| New York | NY | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM BI: $25,000/$50,000; PIP: $50,000 |  | [New York Department of Motor Vehicles](https://dmv.ny.gov/insurance/insurance-requirements) |
+| North Carolina | NC | Yes | 50/100/50 ($50,000 / $100,000 / $50,000) | UM/UIM BI: $50,000/$100,000; UMPD: $50,000 | Updated July 1, 2025 from 30/60/25 to 50/100/50. | [North Carolina Division of Motor Vehicles](https://www.ncdot.gov/dmv/title-registration/insurance-requirements/Pages/default.aspx) |
+| North Dakota | ND | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000; PIP: $30,000 |  | [North Dakota Insurance Department](https://www.insurance.nd.gov/consumers/insurance/auto) |
+| Ohio | OH | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Ohio Bureau of Motor Vehicles](https://www.bmv.ohio.gov/dl-mandatory-insurance.aspx) |
+| Oklahoma | OK | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Oklahoma Insurance Department](https://www.oid.ok.gov/faqs/) |
+| Oregon | OR | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | UM BI: $25,000/$50,000; PIP: $15,000 |  | [Oregon Driver and Motor Vehicle Services](https://www.oregon.gov/odot/dmv/pages/driverid/insurance.aspx) |
+| Pennsylvania | PA | Yes | 15/30/5 ($15,000 / $30,000 / $5,000) | PIP (Medical Benefits): $5,000 |  | [Pennsylvania Insurance Department](https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/auto-insurance) |
+| Rhode Island | RI | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Rhode Island General Laws 31-47-2](https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-2.htm) |
+| South Carolina | SC | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM BI: $25,000/$50,000; UMPD: $25,000 |  | [South Carolina Department of Insurance](https://www.doi.sc.gov/FAQ.aspx?QID=314) |
+| South Dakota | SD | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM/UIM BI: $25,000/$50,000 |  | [South Dakota Codified Laws 32-35-70](https://sdlegislature.gov/Statutes/32-35-70) |
+| Tennessee | TN | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | Not required |  | [Tennessee Department of Revenue](https://www.tn.gov/revenue/title-and-registration/drive-insured-tennessee/why-you-should-have-insurance.html) |
+| Texas | TX | Yes | 30/60/25 ($30,000 / $60,000 / $25,000) | Not required |  | [Texas Department of Insurance](https://www.tdi.texas.gov/pubs/consumer/cb020.html) |
+| Utah | UT | Yes | 30/65/25 ($30,000 / $65,000 / $25,000) | PIP: $3,000 | Updated Jan 1, 2025 from 25/65/15 to 30/65/25. | [Utah Code 31A-22-304](https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S304_2023050320230503.pdf) |
+| Vermont | VT | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM/UIM BI: $50,000/$100,000; UMPD: $10,000 |  | [Vermont Department of Financial Regulation](https://dfr.vermont.gov/consumers/explore-insurance/auto) |
+| Virginia | VA | Yes | 50/100/25 ($50,000 / $100,000 / $25,000) | UM/UIM BI: $50,000/$100,000; UMPD: $25,000 | Uninsured motorist fee option eliminated July 2024; limits rose to 50/100/25 Jan 1, 2025. | [Virginia Department of Motor Vehicles](https://www.dmv.virginia.gov/vehicles/insurance-requirements) |
+| Washington | WA | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | Not required |  | [Washington State Department of Licensing](https://dol.wa.gov/driver-licenses-and-permits/mandatory-insurance) |
+| West Virginia | WV | Yes | 25/50/25 ($25,000 / $50,000 / $25,000) | UM BI: $25,000/$50,000; UMPD: $25,000 |  | [West Virginia Division of Motor Vehicles](https://dmv.wv.gov/consumer-insurance-information) |
+| Wisconsin | WI | Yes | 25/50/10 ($25,000 / $50,000 / $10,000) | UM BI: $25,000/$50,000 |  | [Wisconsin Office of the Commissioner of Insurance](https://oci.wi.gov/Pages/Consumers/PI-233.aspx) |
+| Wyoming | WY | Yes | 25/50/20 ($25,000 / $50,000 / $20,000) | Not required |  | [Wyoming Department of Transportation](https://www.dot.state.wy.us/home/driver_license_records/suspensionsignition-interlock/Frequently%20Asked%20Questions.html) |
 
 *New Hampshire does not mandate auto insurance for drivers who meet state financial responsibility requirements, but policies purchased there must meet the listed limits.

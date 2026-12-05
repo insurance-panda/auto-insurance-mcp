@@ -2,10 +2,11 @@
   "dataset": "US State Minimum Auto Insurance Requirements (2026)",
   "publisher": "Insurance Panda",
   "website": "https://www.insurancepanda.com/",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-12-02",
   "reference_source": "https://www.insure.com/car-insurance/minimum-coverage-levels.html",
   "disclaimer": "Educational reference only. Statutory limits and coverage rules change; verify current requirements with your state DMV or Department of Insurance. Insurance Panda is an independent comparison and education service, not an insurance company or underwriter.",
   "jurisdiction_count": 51,
+  "official_sources_note": "Each state's official_source_url is a state government page or statute that states the liability minimum shown. Links checked December 2, 2026. Additional required coverages (PIP, uninsured and underinsured motorist, medical payments) were checked against official state sources on December 2, 2026.",
   "states": [
     {
       "state": "Alabama",
@@ -17,6 +18,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Alabama Department of Revenue",
+      "official_source_url": "https://www.revenue.alabama.gov/tax-types/mandatory-liability-insurance/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -29,6 +32,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Alaska Division of Motor Vehicles",
+      "official_source_url": "https://dmv.alaska.gov/vehicle-services/mandatory-insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -41,6 +46,8 @@
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Arizona Department of Transportation",
+      "official_source_url": "https://azdot.gov/mvd/services/vehicle-services/vehicle-insurance-information",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -53,6 +60,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Arkansas Insurance Department",
+      "official_source_url": "https://insurance.arkansas.gov/documents/automobile-insurance-brochure/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -65,6 +74,8 @@
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
       "notes": "Updated Jan 1, 2025 from 15/30/5 to 30/60/15.",
+      "official_source": "California Department of Motor Vehicles",
+      "official_source_url": "https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -77,6 +88,8 @@
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Colorado Division of Insurance",
+      "official_source_url": "https://doi.colorado.gov/insurance-products/auto-insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -89,6 +102,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
       "notes": "",
+      "official_source": "Connecticut Insurance Department",
+      "official_source_url": "https://portal.ct.gov/cid/knowledge-base/articles/what-is-auto-insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -101,6 +116,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "PIP: $15,000 per person / $30,000 per accident",
       "notes": "",
+      "official_source": "Delaware Division of Motor Vehicles",
+      "official_source_url": "https://dmv.de.gov/VehicleServices/registration/index.shtml?dc=ve_reg_insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -113,6 +130,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $5,000",
       "notes": "",
+      "official_source": "DC Department of Motor Vehicles",
+      "official_source_url": "https://dmv.dc.gov/service/vehicle-insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -125,6 +144,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "PIP: $10,000",
       "notes": "Bodily injury liability isn't required to register most private passenger vehicles. After certain crashes or violations, drivers must show 10/20/10 under the Financial Responsibility Law, or 100/300/50 (FR-44) after a DUI.",
+      "official_source": "Florida Highway Safety and Motor Vehicles",
+      "official_source_url": "https://www.flhsmv.gov/insurance/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -137,6 +158,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Georgia Office of Commissioner of Insurance",
+      "official_source_url": "https://oci.georgia.gov/insurance-resources/auto",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -149,6 +172,8 @@
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "PIP: $10,000",
       "notes": "Limits increased from 20/40/10 to 40/80/20 for policies effective on or after January 1, 2026.",
+      "official_source": "Hawaii Insurance Division",
+      "official_source_url": "https://cca.hawaii.gov/ins/files/2023/05/Auto-Minimum-Limits-FAQs.pdf",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -161,6 +186,8 @@
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Idaho Department of Insurance",
+      "official_source_url": "https://doi.idaho.gov/consumers/auto-insurance/required-auto-coverage/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -171,8 +198,10 @@
       "bodily_injury_per_person_usd": 25000,
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
-      "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $5,000",
+      "additional_requirements": "UM BI: $25,000/$50,000",
       "notes": "",
+      "official_source": "Illinois Department of Insurance",
+      "official_source_url": "https://idoi.illinois.gov/consumers/consumerinsurance/auto-insurance-shopping-guide.html",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -185,6 +214,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Indiana Bureau of Motor Vehicles",
+      "official_source_url": "https://www.in.gov/bmv/licenses-permits-ids/suspension-and-reinstatement/proof-of-financial-responsibility",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -197,6 +228,8 @@
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Iowa Insurance Division",
+      "official_source_url": "https://iid.iowa.gov/consumers/insurance/auto",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -207,8 +240,10 @@
       "bodily_injury_per_person_usd": 25000,
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
-      "additional_requirements": "UM BI: $25,000/$50,000; PIP: $4,500",
+      "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $4,500",
       "notes": "",
+      "official_source": "Kansas Department of Insurance",
+      "official_source_url": "https://insurance.ks.gov/documents/department/publications/auto-shoppers-guide.pdf",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -219,8 +254,10 @@
       "bodily_injury_per_person_usd": 25000,
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
-      "additional_requirements": "Not required (PIP optional opt-out)",
+      "additional_requirements": "PIP: $10,000 (may be rejected in writing)",
       "notes": "",
+      "official_source": "Kentucky Transportation Cabinet",
+      "official_source_url": "https://drive.ky.gov/Vehicles/Pages/Mandatory-Insurance.aspx",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -233,6 +270,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Louisiana Department of Insurance",
+      "official_source_url": "https://www.ldi.la.gov/docs/default-source/documents/publicaffairs/consumerpublications/consumer's-guide-to-auto-insurance.pdf",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -243,8 +282,10 @@
       "bodily_injury_per_person_usd": 50000,
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
-      "additional_requirements": "MedPay: $2,000; UM BI: $50,000/$100,000",
+      "additional_requirements": "MedPay: $2,000; UM/UIM BI: $50,000/$100,000",
       "notes": "",
+      "official_source": "Maine Bureau of Insurance",
+      "official_source_url": "https://www.maine.gov/pfr/insurance/consumers/auto-insurance/insurance-required-by-law",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -255,8 +296,10 @@
       "bodily_injury_per_person_usd": 30000,
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 15000,
-      "additional_requirements": "UM BI: $30,000/$60,000; UMPD: $15,000",
+      "additional_requirements": "UM/UIM BI: $30,000/$60,000; UMPD: $15,000; PIP: $2,500 (may be waived)",
       "notes": "",
+      "official_source": "Maryland Motor Vehicle Administration",
+      "official_source_url": "https://mva.maryland.gov/title-registration/auto-insurance-requirements",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -269,6 +312,8 @@
       "property_damage_per_accident_usd": 30000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $8,000",
       "notes": "Limits increased July 1, 2025 to 25/50/30; uninsured auto bodily injury rose from 20/40 to 25/50.",
+      "official_source": "Massachusetts Division of Insurance",
+      "official_source_url": "https://www.mass.gov/info-details/basics-of-auto-insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -279,8 +324,10 @@
       "bodily_injury_per_person_usd": 50000,
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 10000,
-      "additional_requirements": "Property Protection: $1,000,000; PIP: $250,000 (standard tier)",
+      "additional_requirements": "Property Protection: $1,000,000; PIP: required, insured chooses the medical limit (unlimited, $500,000 or $250,000; lower options need qualifying health coverage)",
       "notes": "",
+      "official_source": "Michigan Department of Insurance and Financial Services",
+      "official_source_url": "https://www.michigan.gov/autoinsurance/frequently-asked-questions",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -293,6 +340,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $40,000",
       "notes": "",
+      "official_source": "Minnesota Department of Commerce",
+      "official_source_url": "https://mn.gov/commerce-stat/pdfs/auto-insurance-guide.pdf",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -305,6 +354,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Mississippi Insurance Department",
+      "official_source_url": "https://www.mid.ms.gov/mississippi-insurance-department/consumers/auto-insurance/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -315,8 +366,10 @@
       "bodily_injury_per_person_usd": 25000,
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
-      "additional_requirements": "UM/UIM BI: $25,000/$50,000",
+      "additional_requirements": "UM BI: $25,000/$50,000",
       "notes": "",
+      "official_source": "Missouri Department of Revenue",
+      "official_source_url": "https://dor.mo.gov/driver-license/insurance/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -329,6 +382,8 @@
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Montana Code Annotated 61-6-103",
+      "official_source_url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0010/section_0030/0610-0060-0010-0030.html",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -341,6 +396,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
       "notes": "",
+      "official_source": "Nebraska Department of Insurance",
+      "official_source_url": "https://doi.nebraska.gov/important-auto-insurance-and-types-coverage",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -353,6 +410,8 @@
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Nevada Division of Insurance",
+      "official_source_url": "https://doi.nv.gov/Consumers/Automobile-Insurance/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -365,6 +424,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "If insured: MedPay $1,000; UM/UIM BI $25,000/$50,000",
       "notes": "Only US state not requiring auto insurance if financial responsibility is met; limits apply if purchasing a policy.",
+      "official_source": "New Hampshire Insurance Department",
+      "official_source_url": "https://mm.nh.gov/files/uploads/nhid/documents/nh-auto-guide.pdf",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -375,8 +436,10 @@
       "bodily_injury_per_person_usd": 35000,
       "bodily_injury_per_accident_usd": 70000,
       "property_damage_per_accident_usd": 25000,
-      "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000; UIMPD: $25,000; PIP: $15,000",
+      "additional_requirements": "UM/UIM BI: $35,000/$70,000; UMPD: $25,000; UIMPD: $25,000; PIP: $15,000",
       "notes": "Standard policy minimums increased in 2026.",
+      "official_source": "New Jersey Department of Banking and Insurance",
+      "official_source_url": "https://www.nj.gov/dobi/division_consumers/pdf/autoguide2026.pdf",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -389,6 +452,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "New Mexico Motor Vehicle Division",
+      "official_source_url": "https://www.mvd.newmexico.gov/vehicles/insurance/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -399,8 +464,10 @@
       "bodily_injury_per_person_usd": 25000,
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
-      "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $50,000",
+      "additional_requirements": "UM BI: $25,000/$50,000; PIP: $50,000",
       "notes": "",
+      "official_source": "New York Department of Motor Vehicles",
+      "official_source_url": "https://dmv.ny.gov/insurance/insurance-requirements",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -411,8 +478,10 @@
       "bodily_injury_per_person_usd": 50000,
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 50000,
-      "additional_requirements": "UM BI: $50,000/$100,000; UMPD: $50,000",
+      "additional_requirements": "UM/UIM BI: $50,000/$100,000; UMPD: $50,000",
       "notes": "Updated July 1, 2025 from 30/60/25 to 50/100/50.",
+      "official_source": "North Carolina Division of Motor Vehicles",
+      "official_source_url": "https://www.ncdot.gov/dmv/title-registration/insurance-requirements/Pages/default.aspx",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -425,6 +494,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $30,000",
       "notes": "",
+      "official_source": "North Dakota Insurance Department",
+      "official_source_url": "https://www.insurance.nd.gov/consumers/insurance/auto",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -437,6 +508,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Ohio Bureau of Motor Vehicles",
+      "official_source_url": "https://www.bmv.ohio.gov/dl-mandatory-insurance.aspx",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -449,6 +522,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Oklahoma Insurance Department",
+      "official_source_url": "https://www.oid.ok.gov/faqs/",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -461,6 +536,8 @@
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $15,000",
       "notes": "",
+      "official_source": "Oregon Driver and Motor Vehicle Services",
+      "official_source_url": "https://www.oregon.gov/odot/dmv/pages/driverid/insurance.aspx",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -473,6 +550,8 @@
       "property_damage_per_accident_usd": 5000,
       "additional_requirements": "PIP (Medical Benefits): $5,000",
       "notes": "",
+      "official_source": "Pennsylvania Insurance Department",
+      "official_source_url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/auto-insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -485,6 +564,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Rhode Island General Laws 31-47-2",
+      "official_source_url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-2.htm",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -497,6 +578,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000",
       "notes": "",
+      "official_source": "South Carolina Department of Insurance",
+      "official_source_url": "https://www.doi.sc.gov/FAQ.aspx?QID=314",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -509,6 +592,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
       "notes": "",
+      "official_source": "South Dakota Codified Laws 32-35-70",
+      "official_source_url": "https://sdlegislature.gov/Statutes/32-35-70",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -521,6 +606,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Tennessee Department of Revenue",
+      "official_source_url": "https://www.tn.gov/revenue/title-and-registration/drive-insured-tennessee/why-you-should-have-insurance.html",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -533,6 +620,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Texas Department of Insurance",
+      "official_source_url": "https://www.tdi.texas.gov/pubs/consumer/cb020.html",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -545,6 +634,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "PIP: $3,000",
       "notes": "Updated Jan 1, 2025 from 25/65/15 to 30/65/25.",
+      "official_source": "Utah Code 31A-22-304",
+      "official_source_url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S304_2023050320230503.pdf",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -557,6 +648,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $50,000/$100,000; UMPD: $10,000",
       "notes": "",
+      "official_source": "Vermont Department of Financial Regulation",
+      "official_source_url": "https://dfr.vermont.gov/consumers/explore-insurance/auto",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -567,8 +660,10 @@
       "bodily_injury_per_person_usd": 50000,
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
-      "additional_requirements": "UM BI: $50,000/$100,000; UMPD: $25,000",
+      "additional_requirements": "UM/UIM BI: $50,000/$100,000; UMPD: $25,000",
       "notes": "Uninsured motorist fee option eliminated July 2024; limits rose to 50/100/25 Jan 1, 2025.",
+      "official_source": "Virginia Department of Motor Vehicles",
+      "official_source_url": "https://www.dmv.virginia.gov/vehicles/insurance-requirements",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -581,6 +676,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Washington State Department of Licensing",
+      "official_source_url": "https://dol.wa.gov/driver-licenses-and-permits/mandatory-insurance",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -593,6 +690,8 @@
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000",
       "notes": "",
+      "official_source": "West Virginia Division of Motor Vehicles",
+      "official_source_url": "https://dmv.wv.gov/consumer-insurance-information",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -605,6 +704,8 @@
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM BI: $25,000/$50,000",
       "notes": "",
+      "official_source": "Wisconsin Office of the Commissioner of Insurance",
+      "official_source_url": "https://oci.wi.gov/Pages/Consumers/PI-233.aspx",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
     {
@@ -617,6 +718,8 @@
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
       "notes": "",
+      "official_source": "Wyoming Department of Transportation",
+      "official_source_url": "https://www.dot.state.wy.us/home/driver_license_records/suspensionsignition-interlock/Frequently%20Asked%20Questions.html",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     }
   ]
