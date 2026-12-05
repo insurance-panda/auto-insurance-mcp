@@ -1,0 +1,64 @@
+{
+  "manifest_version": "0.3",
+  "name": "insurance-panda-auto-insurance",
+  "display_name": "Insurance Panda: US Auto Insurance Minimums",
+  "version": "1.0.2",
+  "description": "Read-only lookup of 2026 US state minimum auto insurance requirements for all 50 states and D.C., plus plain-English coverage guides.",
+  "long_description": "Read-only MCP server with Insurance Panda's open 2026 dataset of statutory minimum liability limits and required PIP and uninsured motorist coverage, each row with its official state source, for all 50 US states and Washington, D.C. Look up one state, compare several, or read six plain-English car insurance guides. No API keys, no network calls for data.",
+  "author": {
+    "name": "Insurance Panda",
+    "email": "office@insurancepanda.com",
+    "url": "https://www.insurancepanda.com/"
+  },
+  "homepage": "https://github.com/insurance-panda/auto-insurance-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/insurance-panda/auto-insurance-mcp"
+  },
+  "license": "MIT",
+  "keywords": [
+    "auto insurance",
+    "car insurance",
+    "state minimums",
+    "insurance",
+    "open data"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "src/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/src/index.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "get_state_minimums",
+      "description": "Look up 2026 minimum car insurance liability limits and additional state requirements for any US state or Washington, D.C."
+    },
+    {
+      "name": "compare_state_minimums",
+      "description": "Compare 2026 minimum auto insurance requirements across multiple US states, or list states requiring PIP or uninsured motorist coverage."
+    },
+    {
+      "name": "get_coverage_guide",
+      "description": "Retrieve one of Insurance Panda's six plain-English car insurance guides, or list all guides."
+    },
+    {
+      "name": "get_quote_comparison_link",
+      "description": "Validate a 5-digit US ZIP code and return a link to start a free car insurance comparison on Insurance Panda."
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

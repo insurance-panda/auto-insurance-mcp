@@ -62,7 +62,7 @@ npm start
 
 ## Data Sources & Verification
 
-State minimum liability limits and additional state requirements were compiled and verified in November 2026 against [Insure.com's Minimum Car Insurance Requirements by State (Updated Oct 2026)](https://www.insure.com/car-insurance/minimum-coverage-levels.html), reflecting recent 2025–2026 statutory updates in California (`30/60/15`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`), and Virginia (`50/100/25`).
+Each state's liability minimum was checked on December 2, 2026 against an official state source (a DMV, insurance department or statute page), and every row carries that source in `official_source` and `official_source_url`. Required extras (PIP, uninsured and underinsured motorist coverage, medical payments) were checked against official state sources on the same day. The data matches version 2026.6.0 of the [us-auto-insurance-data](https://github.com/insurance-panda/us-auto-insurance-data) dataset, including the 2025 and 2026 changes in California (`30/60/15`), Hawaii (`40/80/20`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`) and Virginia (`50/100/25`).
 
 ## License
 
